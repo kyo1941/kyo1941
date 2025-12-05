@@ -18,4 +18,4 @@
 - 🚧[**WIP**] [my page](https://github.com/kyo1941/my-page)
 
   ポートフォリオサイト<br>
-  Next.js+Spring Bootを使用して開発中
+  Next.js + Ktorを使用して開発中
