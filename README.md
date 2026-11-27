@@ -30,6 +30,6 @@
 
 <div>
   <a href="https://kyo1941.com">
-    <kbd><strong>✨ Visit kyo1941.com</strong></kbd>
+    <kbd><strong>✈️ Visit kyo1941.com</strong></kbd>
   </a>
 </div>
